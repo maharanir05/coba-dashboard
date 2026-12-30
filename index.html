@@ -1,18 +1,18 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kemiskinan di Indonesia, Maret 2026</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css"></head><body><main>
-<header><div><h1>22,93 juta orang Indonesia hidup di bawah garis kemiskinan</h1>
-<p>Maret 2026: 8,07% penduduk, turun 430 ribu orang dari September 2025. Garis kemiskinan Rp669.235 per orang per bulan.</p></div>
-<figure><div id="dots" aria-hidden="true"></div><figcaption id="cap" aria-live="polite"></figcaption></figure></header>
-<section class="split"><article><h2>Tren nasional</h2>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body><div class="app"><nav><strong><span></span>DataWarga</strong><a href="#ringkasan">Ringkasan</a><a href="#tren">Tren</a><a href="#provinsi">Provinsi</a></nav>
+<main><header id="ringkasan"><h1>Kemiskinan di Indonesia</h1><p>Data BPS, Maret 2026. Garis kemiskinan Rp669.235 per orang per bulan.</p></header>
+<div class="grid"><article class="card"><h2>Tertinggi</h2><ul><li><span>Papua Tengah</span><b>30,41%</b></li><li><span>Papua Pegunungan</span><b>26,34%</b></li><li><span>Papua Barat</span><b>18,68%</b></li><li><span>Papua Selatan</span><b>18,54%</b></li></ul></article>
+<div class="card stats"><div><b>22,93 juta</b>penduduk miskin, turun 430 ribu dari September 2025</div><div><b>10,83 | 12,10 juta</b>kota (6,34%) dan desa (10,67%)</div></div>
+<article class="card mid"><h2>Tingkat kemiskinan</h2><div class="ring"><b>8,07%</b></div></article>
+<article id="tren" class="card w2"><h2>Tren nasional</h2>
 <div class="tabs"><button data-m="1" aria-pressed="true">Juta orang</button><button data-m="2" aria-pressed="false">Persentase</button></div>
 <svg id="trend" viewBox="0 0 640 280" role="img" aria-label="Tren kemiskinan 2019 sampai 2026"></svg><p id="read">Arahkan kursor atau ketuk titik untuk melihat angka.</p></article>
-<article><h2>Kota dan desa</h2>
-<dl><dt>Perkotaan: 6,34% (10,83 juta)</dt><dd><i style="width:59.4%"></i></dd><dt>Perdesaan: 10,67% (12,10 juta)</dt><dd><i style="width:100%"></i></dd></dl>
-<p>Tingkat kemiskinan desa sekitar 1,7 kali kota. Dibanding September 2025, kota turun 0,26 poin, desa hanya 0,05 poin.</p></article></section>
-<section><h2>38 provinsi</h2><p>Persentase penduduk miskin. Garis tegak menandai angka nasional. Pilih provinsi untuk melihatnya pada kisi 100 orang.</p>
+<article class="card"><h2>Dari 100 orang</h2><figure><div id="dots" aria-hidden="true"></div><figcaption id="cap" aria-live="polite"></figcaption></figure></article>
+<article class="card"><h2>Terendah</h2><ul><li><span>Bali</span><b>3,44%</b></li><li><span>Kalimantan Selatan</span><b>3,63%</b></li><li><span>DKI Jakarta</span><b>3,96%</b></li><li><span>Kepulauan Riau</span><b>4,09%</b></li></ul></article>
+<section id="provinsi" class="card w3"><h2>38 provinsi</h2><p>Persentase penduduk miskin. Garis tegak menandai angka nasional. Pilih provinsi untuk melihatnya pada kisi 100 orang.</p>
 <div class="tools"><input id="q" type="search" placeholder="Cari provinsi" aria-label="Cari provinsi"><select id="reg" aria-label="Wilayah"><option value="">Semua wilayah</option></select><button id="sort">Urutkan: tertinggi</button><button id="csv">Unduh CSV</button></div>
 <ol id="list"></ol></section>
-<footer>Sumber: Badan Pusat Statistik (BPS), Susenas. Angka provinsi dikutip dari publikasi ulang oleh Dataloka.id. Verifikasi di bps.go.id sebelum dipakai untuk keputusan resmi.</footer>
-</main><script src="data/data.js"></script><script src="assets/app.js"></script></body></html>
+</div><footer>Sumber: Badan Pusat Statistik (BPS), Susenas. Angka provinsi dikutip dari publikasi ulang oleh Dataloka.id. Verifikasi di bps.go.id sebelum dipakai untuk keputusan resmi.</footer>
+</main></div><script src="data/data.js"></script><script src="assets/app.js"></script></body></html>
